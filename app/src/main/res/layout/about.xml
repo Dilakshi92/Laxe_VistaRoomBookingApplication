@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:id="@+id/drawer_layout2"
+    android:layout_height="match_parent"
+    android:background="@drawable/m4"
+    tools:context=".AboutActivity">
+
+    <!-- Main content of the activity -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- ScrollView to allow scrolling of content -->
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/scrollView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Toolbar with Navigation Drawer toggle -->
+                <androidx.appcompat.widget.Toolbar
+                    android:id="@+id/toolbar"
+                    android:layout_width="match_parent"
+                    android:layout_height="?attr/actionBarSize"
+                    android:background="#E4B0C3"
+                    android:titleTextColor="@color/white"
+                    android:text="Welcome Back"
+                    android:elevation="4dp" />
+
+                <!-- Image or Logo of the Resort -->
+                <ImageView
+                    android:id="@+id/iv_logo"
+                    android:layout_width="350dp"
+                    android:layout_height="350dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/logo" />
+
+                <!-- Title for the About page -->
+                <TextView
+                    android:id="@+id/about_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="About LuxeVista Resort"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="24dp"
+                    android:gravity="center"
+                    android:textColor="@color/black" />
+
+                <!-- Description content -->
+                <TextView
+                    android:id="@+id/about_content"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/about_text"
+                    android:textSize="16sp"
+                    android:layout_marginTop="16dp"
+                    android:lineSpacingExtra="4dp"
+                    android:gravity="start"
+                    android:textColor="@android:color/black" />
+
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Drawer Layout for navigation -->
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/navigation_view"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:background="#FFFFFF"
+        android:paddingTop="16dp"
+        app:menu="@menu/drawer_menu" /> <!-- Use app:menu instead of android:menu -->
+
+</androidx.drawerlayout.widget.DrawerLayout>

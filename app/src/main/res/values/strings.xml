@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Luxe Vista Resort</string>
+    <string name="navigation_drawer_open">Open Navigation Drawer</string>
+    <string name="navigation_drawer_close">Close Navigation Drawer</string>
+    <string name="about_text">
+        LuxeVista Resort offers a unique blend of luxury and comfort, providing the best experience in hospitality.
+        With state-of-the-art facilities and breathtaking views, we promise a memorable stay.
+        Our dedicated staff is here to ensure your comfort and satisfaction, making LuxeVista the ultimate destination for relaxation and adventure.
+    </string>
+    <string name="drawer_open">Open Navigation Drawer</string>
+    <string name="drawer_close">Close Navigation Drawer</string>
+</resources>

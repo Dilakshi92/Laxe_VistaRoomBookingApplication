@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/m4"
+    android:padding="16dp">
+
+    <!-- LinearLayout to hold all elements -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Heading for the activity -->
+        <TextView
+            android:id="@+id/roomDetailsHeading"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Room Details"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp"
+            android:gravity="center"/>
+
+        <!-- Room Name Input -->
+        <EditText
+            android:id="@+id/roomNameEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Room Name"
+
+            android:inputType="text" />
+
+        <!-- Room Type Input -->
+        <EditText
+            android:id="@+id/roomTypeEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Room describe"
+
+            android:inputType="text" />
+
+        <!-- Room Price Input -->
+        <EditText
+            android:id="@+id/roomPriceEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Price"
+            android:inputType="numberDecimal" />
+
+        <!-- Room Availability Input -->
+        <EditText
+            android:id="@+id/roomAvailabilityEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Availability"
+
+            android:inputType="number" />
+
+        <!-- Button to select room image -->
+        <Button
+            android:id="@+id/selectImageButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Room Image" />
+
+        <!-- ImageView to show the selected room image -->
+        <ImageView
+            android:id="@+id/roomImageView"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="16dp"
+            android:scaleType="centerCrop"
+            android:visibility="gone" />
+
+        <!-- Save Room Button -->
+        <Button
+            android:id="@+id/saveRoomButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Save Room"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/m4"
+    android:padding="16dp"
+    android:gravity="center">
+
+    <!-- Heading for Admin Page -->
+    <TextView
+        android:id="@+id/adminPageHeading"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Admin Dashboard"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:gravity="center"
+        android:layout_marginBottom="20dp"
+        android:shadowColor="#888888"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="3" />
+
+    <!-- Button to Manage Services -->
+    <Button
+        android:id="@+id/btnManageServices"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add Services"
+        android:layout_marginBottom="20dp"
+        android:backgroundTint="@color/cardview_light_background"
+        android:textColor="@color/black"
+        android:padding="12dp"
+        android:elevation="4dp"
+        android:layout_margin="10dp"
+        android:layout_gravity="center" />
+
+    <!-- Button to Manage Reservations -->
+    <Button
+        android:id="@+id/btnManageReservations"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add Rooms"
+        android:layout_marginBottom="20dp"
+        android:backgroundTint="@color/cardview_light_background"
+        android:textColor="@color/black"
+        android:padding="12dp"
+        android:elevation="4dp"
+        android:layout_margin="10dp"
+        android:layout_gravity="center" />
+
+    <!-- Button to Log Out -->
+    <Button
+        android:id="@+id/btnLogout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Logout"
+        android:backgroundTint="@color/cardview_light_background"
+        android:textColor="@color/black"
+        android:padding="12dp"
+        android:elevation="4dp"
+        android:layout_margin="10dp"
+        android:layout_gravity="center" />
+
+</LinearLayout>
+

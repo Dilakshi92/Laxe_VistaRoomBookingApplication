@@ -1,0 +1,92 @@
+package com.example.luxevistaresortapp20;
+
+import android.content.Intent;
+import android.os.Bundle;
+import androidx.annotation.NonNull;
+import androidx.appcompat.app.ActionBarDrawerToggle;
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.appcompat.widget.Toolbar;
+import androidx.drawerlayout.widget.DrawerLayout;
+import android.view.MenuItem;
+import android.widget.TextView;
+
+import com.google.android.material.navigation.NavigationView;
+
+public class HomepageActivity extends AppCompatActivity {
+
+    private DrawerLayout drawerLayout;
+    private NavigationView navigationView;
+    private Toolbar toolbar;
+    private TextView contentText;
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_homepage);
+
+        // Initialize Views
+        drawerLayout = findViewById(R.id.drawer_layout);
+        navigationView = findViewById(R.id.navigation_view);
+        toolbar = findViewById(R.id.toolbar);
+        contentText = findViewById(R.id.home_content);
+
+        // Set up the Toolbar
+        setSupportActionBar(toolbar);
+
+        // Set up the Drawer Toggle for opening and closing the navigation drawer
+        ActionBarDrawerToggle toggle = new ActionBarDrawerToggle(
+                this, drawerLayout, toolbar,
+                R.string.navigation_drawer_open,
+                R.string.navigation_drawer_close);
+        drawerLayout.addDrawerListener(toggle);
+        toggle.syncState();
+
+        // Set up Navigation Item Click Listener
+        navigationView.setNavigationItemSelectedListener(new NavigationView.OnNavigationItemSelectedListener() {
+            @Override
+            public boolean onNavigationItemSelected(@NonNull MenuItem item) {
+                // Handle navigation item clicks with if conditions
+                if (item.getItemId() == R.id.nav_home) {
+                    // For Home, just update the content text
+                    startActivity(new Intent(HomepageActivity.this, HomepageActivity.class));
+                } else if (item.getItemId() == R.id.nav_about) {
+                    // Navigate to About Activity
+                    startActivity(new Intent(HomepageActivity.this, AboutActivity.class));
+                } else if (item.getItemId() == R.id.nav_room) {
+                    // Navigate to Room Booking Activity
+                    startActivity(new Intent(HomepageActivity.this, ViewRoomActivity.class));
+                }else if (item.getItemId() == R.id.nav_cart) {
+                    // Navigate to Room Booking Activity
+                    startActivity(new Intent(HomepageActivity.this, CartSummary.class));
+                }else if (item.getItemId() == R.id.nav_service) {
+                    // Navigate to Service Booking Activity
+                    startActivity(new Intent(HomepageActivity.this, ServiceActivity.class));
+                } else if (item.getItemId() == R.id.nav_table) {
+                    // Navigate to Table Booking Activity
+                    startActivity(new Intent(HomepageActivity.this, TableBookingActivity.class));
+                } else if (item.getItemId() == R.id.nav_profile) {
+                    // Navigate to Profile Activity
+                    startActivity(new Intent(HomepageActivity.this, ProfileActivity.class));
+                } else if (item.getItemId() == R.id.nav_settings) {
+                    // Navigate to Settings Activity
+                    startActivity(new Intent(HomepageActivity.this, SettingsActivity.class));
+                } else if (item.getItemId() == R.id.nav_logout) {
+                    // Handle logout
+                    logout();
+                }
+
+                // Close the drawer after selecting an item
+                drawerLayout.closeDrawers();
+                return true;
+            }
+        });
+    }
+
+    // Method for logout
+    private void logout() {
+        // Perform any necessary logout actions, such as clearing session data
+        // Navigate to LoginActivity (or any other logout screen)
+        startActivity(new Intent(HomepageActivity.this, LoginActivity.class));
+        finish(); // Close the current activity
+    }
+}

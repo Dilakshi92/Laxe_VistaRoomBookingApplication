@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/m4"
+    android:padding="16dp">
+
+    <!-- Service Name Field -->
+    <EditText
+        android:id="@+id/serviceNameEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Service Name"
+
+        android:inputType="text" />
+
+    <!-- Service Price Field -->
+    <EditText
+        android:id="@+id/servicePriceEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Service Price"
+        android:inputType="numberDecimal"
+        android:layout_below="@id/serviceNameEditText"
+        android:layout_marginTop="16dp" />
+
+    <!-- Service Description Field -->
+    <EditText
+        android:id="@+id/serviceDescriptionEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Service Description"
+        android:inputType="textMultiLine"
+        android:layout_below="@id/servicePriceEditText"
+        android:layout_marginTop="16dp"
+        android:lines="4" />
+
+    <!-- Select Image Button -->
+    <Button
+        android:id="@+id/selectImageButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select Image"
+        android:layout_below="@id/serviceDescriptionEditText"
+        android:layout_marginTop="16dp" />
+
+    <!-- Image View to Display the Selected Image -->
+    <ImageView
+        android:id="@+id/serviceImageView"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_below="@id/selectImageButton"
+        android:layout_marginTop="16dp"
+        android:visibility="gone"
+        android:src="@drawable/room_foreground" />
+
+    <!-- Save Service Button -->
+    <Button
+        android:id="@+id/saveServiceButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save Service"
+        android:layout_below="@id/serviceImageView"
+        android:layout_marginTop="24dp" />
+
+</RelativeLayout>
